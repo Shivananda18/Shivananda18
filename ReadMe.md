@@ -1,5 +1,4 @@
-# 💫 About Me:
-# 💫 About Me:<br>💫 About Me:<br><br>Hi 👋 I'm Shivananda<br><br>🎓 B.E Graduate-2026<br>☕ Currently learning Java and Web Development<br>💻 Interested in Full Stack Development <br>🚀 Passionate about coding, problem solving, and continuous learning<br>🌱 Exploring new technologies and building mini projects<br>📚 Improving my DSA and development skills day by day
+💫 About Me:<br><br>Hi 👋 I'm Shivananda<br><br>🎓 B.E Graduate-2026<br>☕ Currently learning Java and Web Development<br>💻 Interested in Full Stack Development <br>🚀 Passionate about coding, problem solving, and continuous learning<br>🌱 Exploring new technologies and building mini projects<br>📚 Improving my DSA and development skills day by day
 
 
 ## 🌐 Socials:
